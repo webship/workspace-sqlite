@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-sqlite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SQLite, the light database, for Webship Workspace: the DATABASE menu on every project that keeps its data in SQLite files (their tables and sizes, a copy into the backups folder, a copy put back, and the sqlite3 console), and its tool, cmd-tools-sqlite.sh, which opens a file in the project's own web container with PHP's SQLite3, on DDEV, Docker Compose, Podman, Kubernetes, Lando and Docksal. It carries its AI items, each placed in the workspace folder of its kind: an agent, a skill, a command and a prompt. An engine of @webship.co/workspace-database.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
@@ -96,7 +96,7 @@
     }
   },
   "dependencies": {
-    "@webship.co/workspace-database": "^1.0.0"
+    "@webship.co/workspace-database": "^1.0.1"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
