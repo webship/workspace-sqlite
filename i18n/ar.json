@@ -1,0 +1,6 @@
+{
+  "SQLite": "SQLite",
+  "The DATABASE menu of a project's SQLite files: their tables and sizes, copies out and back, the sqlite3 console": "قائمة DATABASE لملفات SQLite في المشروع: جداولها وأحجامها، ونسخها إلى الخارج واستعادتها، وواجهة sqlite3",
+  "Copies kept per project": "عدد النسخ المحفوظة لكل مشروع",
+  "How many copies of one project's SQLite files the backups folder keeps. When a new one is made the oldest go, the copies made before an import among them. 0 keeps every one.": "عدد نسخ ملفات SQLite لمشروع واحد التي يحتفظ بها مجلد النسخ الاحتياطية. عند إنشاء نسخة جديدة تُحذف الأقدم، ومنها النسخ المأخوذة قبل الاستيراد. القيمة 0 تحتفظ بكل النسخ."
+}
