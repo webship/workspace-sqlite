@@ -1,5 +1,9 @@
 # @webship.co/workspace-sqlite
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-sqlite) · [GitHub](https://github.com/webship/workspace-sqlite) · [Issues](https://github.com/webship/workspace-sqlite/issues) · [Releases](https://github.com/webship/workspace-sqlite/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/sqlite) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 SQLite, the light database, for the [Webship Workspace](https://github.com/webship/workspace), the container-based
 development workspace (DDEV by default): the **DATABASE** menu on every project row that keeps its data in a SQLite
 file, a section per file, and its tool, `cmd-tools-sqlite.sh`, on DDEV and on the runtimes the Workspace builds a
@@ -12,14 +16,16 @@ the file `.env` names. The tool opens it in the project's own web container, whi
 there reads it and copies it through SQLite's own backup, so a copy is consistent while the app writes. Nothing is
 installed on this machine for it.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-sqlite
+bash core/scripts/plugins.sh --require @webship.co/workspace-sqlite
 bash core/scripts/plugins.sh --activate sqlite --with-needs
 bash core/scripts/plugins.sh --install sqlite
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require sqlite --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The install places `cmd-tools-sqlite.sh` into every sites folder (dev, test, demos, sandboxes, projects, …), its bash
 functions and arguments under `core/scripts/plugins/sqlite/`, its settings file, its AI items and its webship-js
